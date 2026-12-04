@@ -1,13 +1,8 @@
 window.__steelSpotSnapshot = {
   "source": "99qh primary + 100ppi fallback via akshare snapshot",
-  "generated_at": "2026-12-02T23:12:04.290992+00:00",
+  "generated_at": "2026-12-04T02:28:40.099658+00:00",
   "symbols": {
     "螺纹钢": [
-      {
-        "date": "2020-09-22",
-        "fp": 3537.0,
-        "sp": 3642.0
-      },
       {
         "date": "2020-09-23",
         "fp": 3542.0,
@@ -7502,6 +7497,11 @@ window.__steelSpotSnapshot = {
         "date": "2026-12-02",
         "fp": 3053.0,
         "sp": 3134.0
+      },
+      {
+        "date": "2026-12-03",
+        "fp": 3052.0,
+        "sp": 3155.0
       }
     ],
     "热轧卷板": [
