@@ -1,6 +1,6 @@
 window.__steelSpotSnapshot = {
   "source": "99qh primary + 100ppi fallback via akshare snapshot",
-  "generated_at": "2026-12-16T13:03:52.761833+00:00",
+  "generated_at": "2026-12-17T08:08:22.756648+00:00",
   "symbols": {
     "螺纹钢": [
       {
